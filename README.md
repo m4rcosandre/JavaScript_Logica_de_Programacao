@@ -1,0 +1,1 @@
+Feito para revisar ou aos que não tem onhecimento, aprender um pouco de plógica de programação em JavaScript.
